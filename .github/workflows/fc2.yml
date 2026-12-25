@@ -1,0 +1,39 @@
+# main に変更が入ると、本番 sift-all-iwate.jp (FC2ホームページ) へ送る
+name: 本番(FC2)へ反映
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'test は1ファイルで接続を確認、all は全体を送信'
+        type: choice
+        options: [test, all]
+        default: test
+permissions:
+  contents: read
+concurrency:
+  group: fc2
+  cancel-in-progress: false
+jobs:
+  upload:
+    # 自動送信の入り切り: リポジトリの Variables の FC2_ENABLED が 1 のときだけ
+    if: github.event_name == 'workflow_dispatch' || vars.FC2_ENABLED == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          SITE_URL: http://sift-all-iwate.jp
+      - run: node build/fc2.js "$MODE"
+        env:
+          MODE: ${{ inputs.mode || 'all' }}
+          SITE_URL: http://sift-all-iwate.jp
+          FTP_USER: ${{ secrets.FC2_FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FC2_FTP_PASSWORD }}

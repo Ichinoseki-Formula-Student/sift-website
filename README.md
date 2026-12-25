@@ -34,7 +34,7 @@ GitHub の組織の管理者は2人以上にしておき、卒業前に後輩へ
 
 ## 反映されないとき
 
-GitHub の Actions を開き、「サイトを公開」が赤ければ押します。どのファイルのどこに誤りがあるかが日本語で出ます。失敗している間は、直前のサイトがそのまま出ています。
+GitHub の Actions を開き、「サイトを公開」か「本番(FC2)へ反映」が赤ければ押します。どのファイルのどこに誤りがあるかが日本語で出ます。失敗している間は、直前のサイトがそのまま出ています。
 
 ## 仕組み(開発者向け)
 
@@ -42,7 +42,8 @@ GitHub の Actions を開き、「サイトを公開」が赤ければ押しま�
 - `build/` 生成プログラム。`npm ci && npm run build` で `dist/` に書き出します
 - `build/en.json` 固定の文章の英訳
 - `.pages.yml` 編集画面の設定
-- `.github/workflows/publish.yml` 自動公開の設定。仮のURL(github.io)の間は検索結果に出ず、独自ドメインを設定すると自動で出るようになります
+- `.github/workflows/publish.yml` 自動公開の設定。確認用のURL(github.io)に公開します。検索結果には出ません
+- `.github/workflows/fc2.yml` 本番の http://sift-all-iwate.jp/ (FC2ホームページ)へ送ります。Variables の `FC2_ENABLED` が `1` の間だけ自動で動きます。FTPのユーザー名とパスワードは Secrets の `FC2_FTP_USER` と `FC2_FTP_PASSWORD` です。FC2のファイルマネージャーで直接直した内容は、次の送信で上書きされることがあります
 - 英語版が `/`、日本語版が `/ja/` です
 
 各社のロゴと写真の権利は、それぞれの権利者にあります。
