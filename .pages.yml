@@ -423,6 +423,7 @@ content:
     label: 歴代スポンサー（2023年度まで）
     type: collection
     path: content/past-sponsors
+    filename: "{fields.order}.yml"
     view:
       primary: title
       fields:
