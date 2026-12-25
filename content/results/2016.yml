@@ -1,0 +1,39 @@
+year: 2016
+position: 1
+teams: 13
+win: true
+headline: EVクラス優勝
+headline_en: EV class winners
+summary: EVクラス優勝、総合25位／106チーム
+summary_en: EV class winners, 25th of 106 overall
+image: /media/results/team16.jpg
+text: 大会間近まで不具合と戦い、一抹の不安が残る中で挑んだ大会で、EV総合優秀賞（EVクラス優勝）を獲得。エネルギー消費効率が最も優れているとして省エネ賞1位、すべての種目を完走したことで日本自動車工業会会長賞も受賞しました。総合は前年の79位から25位へ躍進しました。
+text_en: We fought faults until just before the competition and arrived with some unease, but won the EV class. We also took first place in the Energy Saving Award for the best energy efficiency, and the JAMA Chairman’s Award for completing every event. Overall we climbed from 79th the year before to 25th.
+scores:
+  - label: EVクラス総合
+    value: 1位／13チーム
+  - label: 総合
+    value: 25位／106チーム
+  - label: デザイン
+    value: 35位
+  - label: コスト
+    value: 71位
+  - label: プレゼンテーション
+    value: 30位
+  - label: アクセラレーション
+    value: 41位
+  - label: スキッドパッド
+    value: 12位
+  - label: オートクロス
+    value: 47位
+  - label: エンデュランス
+    value: 29位
+  - label: 効率
+    value: 1位
+awards:
+  - name: EV総合優秀賞
+    name_en: EV Overall Excellence Award
+  - name: 省エネ賞1位
+    name_en: Energy Saving Award, 1st place
+  - name: 日本自動車工業会会長賞
+    name_en: JAMA Chairman’s Award

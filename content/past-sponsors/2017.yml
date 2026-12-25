@@ -1,0 +1,209 @@
+title: 2017年度スポンサー様
+title_en: 2017 sponsors
+order: 2017
+sponsors:
+  - name: 株式会社モディー様
+    name_en: MODI Co., Ltd.
+    logo: /media/past-logos/sp_modi.jpg
+    url: http://www.modi.co.jp/index.html
+    text: 自動車の企画から試作製作までを一貫して手掛けている総合デザイン開発会社です。 理想の空力性能を実現するための複雑な形状のカウルでも、 MODI様の充実した設備で製作することが可能です。 大会参加初年度の車両から、カウルの製作をご支援いただいております。
+    text_en: A design and development company covering everything from vehicle planning to prototype building. Its excellent facilities can produce the complex bodywork shapes that ideal aerodynamics call for. It has supported our bodywork since our first competition car.
+  - name: イワフジ工業株式会社様
+    name_en: Iwafuji Industrial Co., Ltd.
+    logo: /media/past-logos/iwafuji.png
+    url: http://www.iwafuji.co.jp/
+    text: 高性能林業機械などの大型林業機械の開発・製造・販売会社です。 溶接やジグ製作のノウハウが、SIFTのフレーム製作に活かされています。 フレームの製作場所と技術提供をご支援頂いております。
+    text_en: Develops, manufactures and sells large, high-performance forestry machinery. Its welding and jig-making know-how goes into SIFT’s frames. Provides space to build our frame and technical assistance.
+  - name: 株式会社リチウムエナジージャパン様
+    name_en: Lithium Energy Japan
+    logo: /media/past-logos/sp_LEJ.jpg
+    url: http://lithiumenergy.jp/jp/index.html
+    text: 大型リチウムイオン電池の開発・製造・販売会社です。 自動車に搭載された実績のあるバッテリーは、 学生フォーミュラマシンにおいても最高のパフォーマンスを発揮します。 バッテリー(LEV50)をご支援いただいております。
+    text_en: Develops, manufactures and sells large lithium-ion batteries. Proven in production cars, they perform superbly in our formula car too. Provides our LEV50 batteries.
+  - name: 株式会社ミツバ様
+    name_en: Mitsuba Corporation
+    logo: /media/past-logos/sp_mitsuba.png
+    url: http://www.mitsuba.co.jp/
+    text: パワーウィンドウモータなどの製造・販売を手掛けている大手自動車部品メーカーです。 ミツバ様の長年培われた高いモータ技術によって、 SIFTのトルクベクタリング技術は成り立っています。 SIFT専用にチューニングされたSRモータをご支援頂いております。
+    text_en: A major automotive parts maker known for power window motors and more. SIFT’s torque vectoring rests on the motor technology it has developed over many years. Provides SR motors tuned specially for SIFT.
+  - name: トヨタ自動車東日本株式会社様
+    name_en: Toyota Motor East Japan, Inc.
+    logo: /media/past-logos/sp_toyotaej.jpg
+    url: http://www.toyota-ej.co.jp/index_top.html
+    text: テスト走行の場として岩手工場の駐車場をご提供頂きました。
+    text_en: Provided the car park at its Iwate plant for test runs.
+  - name: 東北日発株式会社様
+    name_en: Tohoku Nippatsu Co., Ltd.
+    logo: /media/past-logos/sp_tnk.gif
+    url: http://www.tnkspg.co.jp/
+    text: サスペンション用スプリングを 製作して頂きました。
+    text_en: Made our suspension springs.
+  - name: ヒロセ電機様
+    name_en: Hirose Electric Co., Ltd.
+    logo: /media/past-logos/hrs.jpg
+    url: https://www.hirose.com/jp/
+    text: 高電圧コネクタと活動資金をご支援いただきました。
+    text_en: Provided high-voltage connectors and funding.
+  - name: アイシンコムクルーズ様
+    name_en: Aisin Comcruise Co., Ltd.
+    url: https://www.aisin-comcruise.com/
+    text: 活動資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: 澤瀬研究室様
+    name_en: Sawase Laboratory
+    logo: /media/past-logos/sp_sawase.png
+    url: http://www.ichinoseki.ac.jp/mech/current_staff/sawase/index.html
+    text: 活動資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: 株式会社ミスミ様
+    name_en: MISUMI
+    logo: /media/past-logos/misumi.jpg
+    url: http://www.misumi.co.jp/
+    text: 学生支援、物品のご支援を頂いております。
+    text_en: Provided student support and supplies.
+  - name: 株式会社 ピーアンドエーテクノロジーズ様
+    name_en: P&A Technologies
+    logo: /media/past-logos/sp-p_and_a.png
+    url: http://www.pa-tec.com/
+    text: 活動資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: いわぎん事業創造キャピタル株式会社様
+    name_en: Iwagin Jigyo Sozo Capital
+    logo: /media/past-logos/sp_IJVC.jpg
+    url: http://igjs-vc.co.jp/
+    text: 活動資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: トヨタ紡織東北株式会社様
+    name_en: Toyota Boshoku Tohoku Corporation
+    logo: /media/past-logos/sp_tbtohoku.gif
+    url: http://www.tb-tohoku.co.jp/
+    text: 活動資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: 株式会社佐原様
+    name_en: Sahara Co., Ltd.
+    logo: /media/past-logos/sp_sahara.gif
+    url: http://sahara-s.co.jp/
+    text: 活動資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: 株式会社デンソー岩手様
+    name_en: DENSO Iwate Corporation
+    url: http://www.denso-iwate.co.jp/
+    text: 活動資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: 岩手製鉄株式会社様
+    name_en: Iwate Iron Corporation
+    logo: /media/past-logos/iic.jpg
+    url: http://iwateiron.co.jp/
+    text: 活動資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: 一関産業集積推進協議会様
+    name_en: Ichinoseki Industrial Cluster Promotion Council
+    logo: /media/past-logos/ichinosekisangyo.png
+    url: http://www.city.ichinoseki.iwate.jp/kogyo/
+    text: 活動資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: 株式会社VSN様
+    name_en: VSN, Inc.
+    logo: /media/past-logos/vsn.png
+    url: http://www.vsn.co.jp/
+    text: 活動資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: 日本ピストンリング株式会社様
+    name_en: Nippon Piston Ring Co., Ltd.
+    logo: /media/past-logos/nippis.png
+    url: http://www.npr.co.jp/
+    text: 活動資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: 住友電装株式会社様
+    name_en: Sumitomo Wiring Systems, Ltd.
+    logo: /media/past-logos/sumitomodenso.png
+    url: http://www.sws.co.jp/
+    text: 電線、コネクタの物品を提供して頂きました。
+    text_en: Provided wires and connectors.
+  - name: 株式会社深井製作所様
+    name_en: Fukai Seisakusho Co., Ltd.
+    logo: /media/past-logos/fukai.jpg
+    url: http://www.fukai.co.jp/
+    text: エンボスシートをご支援を頂きました。
+    text_en: Provided embossed sheet.
+  - name: 協和工業株式会社様
+    name_en: Kyowa Industrial Co., Ltd.
+    logo: /media/past-logos/kyowa.png
+    url: http://www.kyowa-uj.com/
+    text: 等速ジョイントをご提供を頂きました。
+    text_en: Provided constant-velocity joints.
+  - name: 株式会社EJサービス様
+    name_en: EJ Service
+    url: http://www.ej-service.co.jp/
+    text: 資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: 株式会社ミクニ様
+    name_en: Mikuni Corporation
+    logo: /media/past-logos/mikuni.png
+    url: http://www.mikuni.co.jp/
+    text: 資金のご支援を頂きました。
+    text_en: Provided funding.
+  - name: 株式会社千田精密工業様
+    name_en: Chida Seimitsu Kogyo
+    url: http://www.chidaseimitsu.com/
+    text: 半導体・航空機・自動車関連の高精度加工部品を得意とする会社です。 少量・多品種の受注を徹底して追求してきたことによる材料や加工のノウハウが SIFTのマシンにも活かされています。TVDのケーシングの加工・技術提供をご支援いただいております。
+    text_en: Specialises in high-precision machined parts for semiconductors, aircraft and vehicles. The material and machining know-how it has built up through small-lot, high-variety work goes into SIFT’s cars. Machines our TVD casing and provides technical assistance.
+  - name: 株式会社匠様
+    name_en: Takumi Co., Ltd.
+    logo: /media/past-logos/takumi.png
+    url: http://www.mapion.co.jp/phonebook/M26037/03205/20330211426/
+    text: 金属の精密加工を得意とする会社です。 豊富な経験による加工のノウハウがSIFTのTVDにも盛り込まれています。 TVDの内部構成部品の加工をご支援いただいております。
+    text_en: Specialises in precision metal machining. Its extensive know-how is built into SIFT’s TVD. Machines the TVD’s internal components.
+  - name: 三幸歯車工業株式会社様
+    name_en: Sanko Haguruma Kogyo
+    logo: /media/past-logos/sp_sankou.gif
+    url: http://www.sankouhaguruma.com/
+    text: 歯車の設計製作・歯切加工を専門とする工場です。 TVDに採用されている信頼性の高い歯車は、 過酷な条件で走行するフォーミュラマシンにとって、 マシン全体の信頼性向上に繋がります。歯車の加工・技術提供をご支援いただいております。
+    text_en: Specialises in gear design, production and cutting. The reliable gears in our TVD improve the reliability of the whole car under harsh conditions. Provides gear machining and technical assistance.
+  - name: 株式会社長島製作所様
+    name_en: Nagashima Seisakusho
+    logo: /media/past-logos/nagashima.png
+    url: https://www.nagashima-mfg.com/
+    text: 板金を得意とする会社です。バッテリーコンテナの板材の加工をご支援頂きました。
+    text_en: Specialises in sheet metal. Machined the panels for our battery container.
+  - name: 新菱オート株式会社シンリョウレーシングチーム様
+    name_en: Shinryo Auto Co., Ltd. / Shinryo Racing Team
+    logo: /media/past-logos/sp_shinryo.png
+    url: http://www.shinryo-auto.co.jp/index1.html
+    text: スーパー耐久に参戦しているレースチームです。ドライバー装備のレンタルを2015年よりご支援頂いております。
+    text_en: A racing team competing in Super Taikyu. Has lent us driver equipment since 2015.
+  - name: 日信工業株式会社様
+    name_en: Nissin Kogyo Co., Ltd.
+    logo: /media/past-logos/sp_nissin.gif
+    url: http://www.nissinkogyo.co.jp/
+    text: ブレーキ装置を開発製造している会社です。 キャリパー・ブレーキパッドの提供の御支援を頂きました。
+    text_en: Develops and manufactures brake systems. Provided calipers and brake pads.
+  - name: エヌケーエヌ株式会社様
+    name_en: NKN Ltd.
+    logo: /media/past-logos/sp_nkn.jpg
+    url: http://www.nkn-joints.co.jp/
+    text: 世界的な等速ジョイントメーカーです。オリジナルドライブシャフト製作のご支援を頂いております。
+    text_en: A global maker of constant-velocity joints. Supports the production of our custom driveshafts.
+  - name: 公益社団法人自動車技術会東北支部様
+    name_en: JSAE Tohoku Branch
+    logo: /media/past-logos/sp_jsae.png
+    url: http://www.jsae.net/tohoku/
+    text: 学生フォーミュラ大会の主催です。交流会・運営など様々な場面で学生をご支援頂いております。
+    text_en: Part of the body that organises Formula SAE Japan. Supports students in many ways, from exchange events to running the competition.
+  - name: 市光工業株式会社様
+    name_en: Ichikoh Industries, Ltd.
+    logo: /media/past-logos/ichikoh.png
+    url: http://www.ichikoh.com/
+    text: 自動車用ランプ・ミラーの開発製造会社です。高電圧動作ランプ・ブレーキライトの提供のご支援を頂きました。
+    text_en: Develops and manufactures automotive lamps and mirrors. Provided the high-voltage indicator lamp and brake light.
+  - name: エレヴィックス様
+    name_en: Elevix
+    url: https://www.facebook.com/elevix/
+    text: 岩手大学・県立大学による学内カンパニーです。EVHighschoolによる新入生教育のご支援を頂いております。
+    text_en: An on-campus company run by Iwate University and Iwate Prefectural University. Supports new member training through EVHighschool.
+  - name: 一関工業高等専門学校様・岩手大学様・岩手県立大学様
+    name_en: NIT, Ichinoseki College, Iwate University and Iwate Prefectural University
+    logo: /media/past-logos/kousen_logo.png
+    url: http://www.ichinoseki.ac.jp/
+    text: チームの立ち上げから現在に至るまでのバックアップをして頂いているのが、 一関工業高等専門学校・岩手大学・岩手県立大学です。車両を製作するには、 学校で学ぶことのできる工学的な専門知識が必要不可欠です。 活動場所と活動資金のご支援を頂いております。
+    text_en: They have backed the team since its founding. Building a car requires the engineering knowledge we learn at school. Provide our workspace and funding.

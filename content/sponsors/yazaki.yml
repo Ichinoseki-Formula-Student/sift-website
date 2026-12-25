@@ -1,0 +1,11 @@
+name: 矢崎総業株式会社
+name_en: Yazaki Corporation
+order: 300
+years:
+  - "2026"
+logo: /media/logos/yazaki.png
+url: https://www.yazaki-group.com/
+support:
+  - year: 2015年度
+    text: サービスプラグをご提供いただきました。
+    text_en: Provided a service plug.

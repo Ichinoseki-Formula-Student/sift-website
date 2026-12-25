@@ -1,0 +1,522 @@
+# 編集画面(Pages CMS)の設定。項目を増やすときは build/load.js も合わせて直す
+# commit.identity は user にしない(編集者のメールアドレスが公開の履歴に残るため)
+media:
+  input: public/media
+  output: /media
+settings:
+  content:
+    merge: true
+content:
+  - name: news
+    label: ニュース
+    type: collection
+    path: content/news
+    filename: "{year}-{month}-{day}-{hour}{minute}{second}.md"
+    view:
+      primary: title
+      fields:
+        - title
+        - date
+      sort:
+        - date
+        - title
+      search:
+        - title
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: タイトル
+        type: string
+        required: true
+      - name: date
+        label: 日付
+        type: date
+        required: true
+        description: この日付の新しい順に並びます
+      - name: image
+        label: 写真
+        type: image
+        description: 一覧と記事の上部に出ます。なければSIFTのロゴが出ます
+        options:
+          path: public/media/news
+          rename: safe
+          extensions:
+            - jpg
+            - jpeg
+            - png
+            - webp
+      - name: body
+        label: 本文
+        type: rich-text
+        description: 見出し、太字、リンク、写真などが使えます
+        options:
+          path: public/media/news
+          rename: safe
+      - name: title_en
+        label: タイトル（英語）
+        type: string
+        description: 空のままだと、英語版にも日本語が出ます
+      - name: body_en
+        label: 本文（英語）
+        type: text
+        description: 空のままだと、英語版にも日本語が出ます。Markdownで書けます
+      - name: date_text
+        label: 日付の表示
+        type: string
+        description: "複数日の行事だけ書きます。例: 2025/9/8~13"
+      - name: draft
+        label: 下書き（サイトに出さない）
+        type: boolean
+        default: false
+        description: リポジトリは公開なので、秘密の内容は下書きでも書かないでください
+  - name: sponsors
+    label: スポンサー
+    type: collection
+    path: content/sponsors
+    filename:
+      template: s{year}{month}{day}{hour}{minute}{second}.yml
+      field: create
+    view:
+      primary: name
+      fields:
+        - name
+        - years
+        - order
+      sort:
+        - order
+        - name
+      search:
+        - name
+        - name_en
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: name
+        label: 会社名
+        type: string
+        required: true
+        description: 「様」は付けません
+      - name: name_en
+        label: 会社名（英語）
+        type: string
+        description: 空のままだと、英語版にも日本語が出ます
+      - name: years
+        label: ご支援いただいた年度
+        type: select
+        required: true
+        description: 複数選べます。選んだ年度の一覧にロゴが出ます
+        options:
+          multiple: true
+          values:
+            - "2025"
+            - "2026"
+            - "2027"
+            - "2028"
+            - "2029"
+            - "2030"
+            - "2031"
+            - "2032"
+            - "2033"
+            - "2034"
+            - "2035"
+      - name: logo
+        label: ロゴ
+        type: image
+        description: 白い背景に載ります。余白の少ない画像がきれいです
+        options:
+          path: public/media/logos
+          rename: safe
+          extensions:
+            - jpg
+            - jpeg
+            - png
+            - webp
+      - name: url
+        label: 公式サイトのURL
+        type: string
+        description: https:// から書きます
+      - name: photo
+        label: 支援品の写真
+        type: image
+        description: 会社のページの背景に大きく出ます。横1600px以上がきれいです
+        options:
+          path: public/media/sponsors
+          rename: safe
+          extensions:
+            - jpg
+            - jpeg
+            - png
+            - webp
+      - name: photo_caption
+        label: 写真の説明
+        type: string
+      - name: photo_caption_en
+        label: 写真の説明（英語）
+        type: string
+        description: 空のままだと、英語版にも日本語が出ます
+      - name: support
+        label: ご支援の内容
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.year}"
+        description: 新しい年度を上に書きます
+        fields:
+          - name: year
+            label: 年度
+            type: string
+            required: true
+            description: "例: 2026年度"
+          - name: text
+            label: 内容
+            type: text
+            required: true
+          - name: text_en
+            label: 内容（英語）
+            type: text
+            description: 空のままだと、英語版にも日本語が出ます
+      - name: order
+        label: 並び順
+        type: number
+        description: 小さい数字ほど前に出ます。空だと最後です
+  - name: results
+    label: 大会結果
+    type: collection
+    path: content/results
+    filename:
+      template: "{fields.year}.yml"
+      field: create
+    view:
+      primary: headline
+      fields:
+        - year
+        - headline
+      sort:
+        - year
+      default:
+        sort: year
+        order: desc
+    fields:
+      - name: year
+        label: 年度
+        type: number
+        required: true
+      - name: headline
+        label: 見出し
+        type: string
+        required: true
+      - name: headline_en
+        label: 見出し（英語）
+        type: string
+        description: 空のままだと、英語版にも日本語が出ます
+      - name: summary
+        label: ひとこと成績
+        type: string
+        description: "トップページの一覧に出ます。例: 総合35位／93チーム"
+      - name: summary_en
+        label: ひとこと成績（英語）
+        type: string
+        description: 空のままだと、英語版にも日本語が出ます
+      - name: position
+        label: EVクラスの順位
+        type: number
+        description: 順位がない年は空にします
+      - name: teams
+        label: EVクラスの参加チーム数
+        type: number
+      - name: win
+        label: 優勝した年（オレンジ色で強調）
+        type: boolean
+        default: false
+      - name: image
+        label: 写真
+        type: image
+        options:
+          path: public/media/results
+          rename: safe
+          extensions:
+            - jpg
+            - jpeg
+            - png
+            - webp
+      - name: text
+        label: 説明
+        type: text
+      - name: text_en
+        label: 説明（英語）
+        type: text
+        description: 空のままだと、英語版にも日本語が出ます
+      - name: scores
+        label: 審査ごとの成績
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.label} {fields.value}"
+        fields:
+          - name: label
+            label: 項目
+            type: string
+            required: true
+          - name: value
+            label: 成績
+            type: string
+      - name: awards
+        label: 受賞
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name}"
+        fields:
+          - name: name
+            label: 賞の名前
+            type: string
+            required: true
+          - name: name_en
+            label: 賞の名前（英語）
+            type: string
+            description: 空のままだと、英語版にも日本語が出ます
+  - name: machines
+    label: マシン
+    type: collection
+    path: content/machines
+    filename:
+      template: "{fields.year}.yml"
+      field: create
+    view:
+      primary: code
+      fields:
+        - code
+        - year
+        - concept
+      sort:
+        - year
+      default:
+        sort: year
+        order: desc
+    fields:
+      - name: code
+        label: 型式
+        type: string
+        required: true
+        description: "例: IF-27"
+      - name: year
+        label: 年度
+        type: number
+        required: true
+      - name: concept
+        label: コンセプト
+        type: string
+      - name: concept_en
+        label: コンセプト（英語）
+        type: string
+        description: 空のままだと、英語版にも日本語が出ます
+      - name: image
+        label: 写真
+        type: image
+        required: true
+        options:
+          path: public/media/machines
+          rename: safe
+          extensions:
+            - jpg
+            - jpeg
+            - png
+            - webp
+      - name: weight
+        label: 重量
+        type: string
+        description: "例: 359.5kg"
+      - name: power
+        label: 最大出力
+        type: string
+      - name: wheelbase
+        label: ホイールベース
+        type: string
+      - name: battery
+        label: バッテリー
+        type: string
+      - name: description
+        label: 説明
+        type: text
+        description: 空の行で段落が分かれます
+      - name: description_en
+        label: 説明（英語）
+        type: text
+        description: 空のままだと、英語版にも日本語が出ます
+      - name: leader
+        label: プロジェクトリーダー
+        type: string
+      - name: specs
+        label: スペック表
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.label}: {fields.value}"
+        fields:
+          - name: label
+            label: 項目
+            type: string
+            required: true
+          - name: value
+            label: 値
+            type: text
+      - name: feature_title
+        label: 下段の見出し
+        type: string
+        description: 空だと「特徴」になります
+      - name: feature_title_en
+        label: 下段の見出し（英語）
+        type: string
+        description: 空のままだと、英語版にも日本語が出ます
+      - name: feature_text
+        label: 下段の説明
+        type: text
+      - name: feature_text_en
+        label: 下段の説明（英語）
+        type: text
+        description: 空のままだと、英語版にも日本語が出ます
+      - name: photos
+        label: 下段の写真
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.caption}"
+        fields:
+          - name: image
+            label: 写真
+            type: image
+            required: true
+            options:
+              path: public/media/machines
+              rename: safe
+              extensions:
+                - jpg
+                - jpeg
+                - png
+                - webp
+          - name: caption
+            label: 説明
+            type: string
+          - name: caption_en
+            label: 説明（英語）
+            type: string
+            description: 空のままだと、英語版にも日本語が出ます
+      - name: crop_photos
+        label: 下段の写真を枠いっぱいに切り抜く
+        type: boolean
+      - name: cad
+        label: メイン写真が白背景の図
+        type: boolean
+      - name: youtube
+        label: YouTubeの動画ID
+        type: string
+        description: URLの v= の後ろの文字です
+  - name: past-sponsors
+    label: 歴代スポンサー（2023年度まで）
+    type: collection
+    path: content/past-sponsors
+    view:
+      primary: title
+      fields:
+        - title
+        - order
+      sort:
+        - order
+      default:
+        sort: order
+        order: desc
+    operations:
+      create: false
+      rename: false
+      delete: false
+    fields:
+      - name: title
+        label: 見出し
+        type: string
+        required: true
+      - name: title_en
+        label: 見出し（英語）
+        type: string
+        description: 空のままだと、英語版にも日本語が出ます
+      - name: order
+        label: 並び順（大きいほど上）
+        type: number
+      - name: sponsors
+        label: スポンサー
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name}"
+        fields:
+          - name: name
+            label: 会社名
+            type: string
+            required: true
+          - name: name_en
+            label: 会社名（英語）
+            type: string
+            description: 空のままだと、英語版にも日本語が出ます
+          - name: logo
+            label: ロゴ
+            type: image
+            options:
+              path: public/media/past-logos
+              rename: safe
+              extensions:
+                - jpg
+                - jpeg
+                - png
+                - webp
+          - name: url
+            label: URL
+            type: string
+          - name: text
+            label: 内容
+            type: text
+          - name: text_en
+            label: 内容（英語）
+            type: text
+            description: 空のままだと、英語版にも日本語が出ます
+  - name: settings
+    label: サイトの設定
+    type: file
+    path: content/settings.yml
+    fields:
+      - name: current_year
+        label: 今年度
+        type: number
+        required: true
+        description: 年度が変わったら書き換えます。スポンサー欄の「〇〇年度」が切り替わります
+      - name: email
+        label: 問い合わせ先のメールアドレス
+        type: string
+        required: true
+      - name: name_only_sponsors
+        label: ロゴのないスポンサー
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name}"
+        fields:
+          - name: name
+            label: 名前
+            type: string
+            required: true
+          - name: name_en
+            label: 名前（英語）
+            type: string
+            description: 空のままだと、英語版にも日本語が出ます
+          - name: year
+            label: 年度
+            type: number
+            required: true

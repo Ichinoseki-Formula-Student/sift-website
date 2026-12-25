@@ -1,0 +1,74 @@
+code: IF-17
+year: 2017
+concept: 意のままに操れるクルマ
+concept_en: A car that goes where you want it to
+image: /media/machines/if17.jpg
+weight: 364kg
+power: 16kW
+wheelbase: 1760mm
+battery: 7.4kWh
+description: 2017年度はEVクラスから総合上位を目指せる車両、学生フォーミュラをEVの時代に持ち込める車両を目指して設計しました。車両全体の設計を見直し、重量は前年度車両のおよそ5分の4と大幅な軽量化を行いました。また、チームの武器である駆動装置(TVD)の小型軽量化や、より洗練された形状のカウル、出力の向上などによって、よりパワフルな走りを実現することができました。
+description_en: For 2017 we designed a car that could aim for a high overall placing from the EV class and bring the competition into the EV era. We reworked the whole design and cut the weight to roughly four-fifths of the previous car. A smaller, lighter TVD, our team’s key weapon, along with cleaner bodywork and more output, gave it a more powerful drive.
+leader: 中津川 壮
+specs:
+  - label: 型式
+    value: IF-17
+  - label: 全長×全幅×全高
+    value: 2900ｘ1500ｘ1173[mm]
+  - label: ホイールベース
+    value: 1760[mm]
+  - label: トレッド
+    value: |-
+      フロント 1300[mm]
+      リア 1300[mm]
+  - label: 車両重量
+    value: 364.0[kg]
+  - label: 前後重量配分
+    value: 30：70
+  - label: サスペンション方式
+    value: |-
+      フロント ダブルウィッシュボーン
+      リア ダブルウィッシュボーン
+  - label: ダンパー
+    value: OHLINS ダンパー
+  - label: ショックスプリング
+    value: 東北日発オーダーメイド
+  - label: ブレーキ
+    value: NISSIN 2ポットキャリパー
+  - label: ホイールサイズ
+    value: |-
+      フロント 13inch
+      リア 13inch
+  - label: ドライタイヤ
+    value: |-
+      フロント Hoosier 20.5ｘ6.0-13
+      リア Hoosier 20.5ｘ7.0-13
+  - label: レインタイヤ
+    value: |-
+      フロント Hoosier 21x6.5-13
+      リア Hoosier 21x6.5-13
+  - label: 駆動方式
+    value: RWD(後輪駆動)
+  - label: 駆動装置
+    value: 2Motor-TVD
+  - label: モータ
+    value: |-
+      モータ方式 SRモータｘ2
+      最大出力 16[kW]
+      最大トルク 45[Nm]
+  - label: バッテリー
+    value: |-
+      搭載バッテリー LEV50-4
+      電池容量 7.4[kWh]
+  - label: フレーム
+    value: 25.4mmｘt6.0mm STKM13
+  - label: カウル
+    value: MODI オーダーメイド GFRP
+feature_title: 特徴
+feature_title_en: Key features
+feature_text: 小型軽量化したTVD
+feature_text_en: A smaller, lighter TVD
+photos:
+  - image: /media/machines/tvd_2017.jpg
+    caption: TVDのCAD図
+    caption_en: CAD image of the TVD

@@ -1,0 +1,15 @@
+name: 太平洋精工株式会社
+name_en: Pacific Engineering Corporation (PEC)
+order: 340
+years:
+  - "2026"
+  - "2025"
+logo: /media/logos/pec.png
+url: https://www.pecj.co.jp/
+photo: /media/sponsors/pec.jpg
+photo_caption: 高電圧システムを保護するヒューズ
+photo_caption_en: Fuses that protect the high-voltage system
+support:
+  - year: 2025年度
+    text: ヒューズをご支援いただきました。高電圧システムの保護に使用しています。
+    text_en: Provided fuses, used to protect the high-voltage system.

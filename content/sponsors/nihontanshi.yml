@@ -1,0 +1,21 @@
+name: 日本端子株式会社
+name_en: Nippon Tanshi Co., Ltd.
+order: 200
+years:
+  - "2026"
+  - "2025"
+logo: /media/logos/nihontanshi.png
+url: https://www.nippon-tanshi.com/
+photo: /media/sponsors/nihontanshi.jpg
+photo_caption: 基板用コネクタと高電圧中継コネクタ
+photo_caption_en: Board connectors and high-voltage inline connectors
+support:
+  - year: 2025年度
+    text: 基板用コネクタK47シリーズと、高電圧中継コネクタK10シリーズをご支援いただきました。
+    text_en: Provided K47 series board connectors and K10 series high-voltage inline connectors.
+  - year: 2019年度、2022・2023年度
+    text: 活動資金のご支援に加え、回路基板とチームオリジナルのバナーを製作していただきました。花泉工場の見学では、端子とコネクタの製造を学びました。
+    text_en: Provided funding, and made circuit boards and a team banner for us. We also toured the Hanaizumi plant and learned how terminals and connectors are made.
+  - year: 2018年度
+    text: 一関市花泉町に工場があるご縁で、この年からご支援いただいています。
+    text_en: Nippon Tanshi has a plant in Hanaizumi, Ichinoseki, and began supporting us this year.

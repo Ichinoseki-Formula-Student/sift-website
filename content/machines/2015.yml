@@ -1,0 +1,78 @@
+code: IF-15
+year: 2015
+concept: 意のままに操れるクルマ
+concept_en: A car that goes where you want it to
+image: /media/machines/if15.jpg
+weight: 540kg
+power: 16kW
+wheelbase: 1760mm
+battery: 7.4kWh
+description: 2015年度はクルマの基本的な性能を重視し、ドライバーの思い通りに操れるマシンを目指しました。大きな特徴は２つのモータの出力を一つにまとめ、左右の車輪のトルクを任意に移動できる駆動装置(TVD)の搭載です。TVDを搭載したマシンが学生フォーミュラに参戦するのは全世界でも初めてです。初参戦ながら、EVクラスでの参戦、TVDの搭載など難しい試みに挑みました。
+description_en: For 2015 we focused on the fundamentals, aiming for a car that does exactly what the driver wants. Its key feature is a drive unit (TVD) that combines the output of two motors and can shift torque freely between the left and right wheels. It was the first car with a TVD in any student formula competition in the world. In our very first season we took on the EV class and the TVD together.
+leader: 千葉 元晴
+specs:
+  - label: 型式
+    value: IF-15
+  - label: 全長×全幅×全高
+    value: 2800ｘ1500ｘ1385[mm]
+  - label: ホイールベース
+    value: 1760[mm]
+  - label: トレッド
+    value: |-
+      フロント 1300[mm]
+      リア 1300[mm]
+  - label: 車両重量
+    value: 540[kg]
+  - label: 前後重量配分
+    value: 30：70
+  - label: サスペンション方式
+    value: |-
+      フロント ダブルウィッシュボーン
+      リア ダブルウィッシュボーン
+  - label: ダンパー
+    value: OHLINS ダンパー
+  - label: ショックスプリング
+    value: 東北日発オーダーメイド
+  - label: ブレーキ
+    value: NISSIN 2ポットキャリパー
+  - label: ホイールサイズ
+    value: |-
+      フロント 13inch
+      リア 13inch
+  - label: ドライタイヤ
+    value: |-
+      フロント Hoosier 20.5ｘ6.0-13
+      リア Hoosier 20.5ｘ7.0-13
+  - label: レインタイヤ
+    value: |-
+      フロント FALKEN 175-60R13 77H
+      リア FALKEN 185-60R13 80H
+  - label: 駆動方式
+    value: RWD(後輪駆動)
+  - label: 駆動装置
+    value: 2Motor-TVD
+  - label: モータ
+    value: |-
+      モータ方式 SRモータｘ2
+      最大出力 16[kW]
+      最大トルク 45[Nm]
+  - label: バッテリー
+    value: |-
+      搭載バッテリー LEV50-4Ｘ10
+      電池容量 7.4[kWh]
+  - label: フレーム
+    value: 25.4mmｘt6.0mm STKM13
+  - label: カウル
+    value: MODI オーダーメイド GFRP
+feature_title: 特徴
+feature_title_en: Key features
+feature_text: 世界初の「2モータトルク差増幅型TVD（トルクベクタリングデファレンシャル）」搭載により、旋回性能の向上を図ります。
+feature_text_en: The world’s first two-motor torque-difference-amplifying TVD (torque vectoring differential) improves cornering performance.
+photos:
+  - image: /media/machines/machine_TVD.png
+    caption: TVDのCAD図
+    caption_en: CAD image of the TVD
+  - image: /media/machines/machine_TVDSYS.png
+    caption: TVDの内部構造図
+    caption_en: Internal structure of the TVD
+youtube: 2S2mqf1GNgA

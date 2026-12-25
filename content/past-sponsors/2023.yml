@@ -1,0 +1,63 @@
+title: 2022年度、2023年度スポンサー様
+title_en: 2022 and 2023 sponsors
+order: 2023
+sponsors:
+  - name: 本田技研工業株式会社様
+    name_en: Honda Motor Co., Ltd.
+    logo: /media/past-logos/sp_honda.png
+    url: https://www.honda.co.jp/
+    text: 二輪車、四輪車をはじめ、航空機や自社製汎用エンジンを利用した製品を開発・販売している会社です。 電気自動車の心臓となるモータをご支援頂いております。
+    text_en: Develops and sells motorcycles, cars, aircraft and products powered by its own general-purpose engines. Honda provides the motors at the heart of our EV.
+  - name: イワフジ工業株式会社様
+    name_en: Iwafuji Industrial Co., Ltd.
+    logo: /media/past-logos/iwafuji.png
+    url: http://www.iwafuji.co.jp/
+    text: 高性能林業機械などの大型林業機械の開発・製造・販売会社です。 溶接やジグ製作のノウハウが、SIFTのフレーム製作に活かされています。 フレームの製作場所と技術提供をご支援頂いております。
+    text_en: Develops, manufactures and sells large, high-performance forestry machinery. Its welding and jig-making know-how goes into SIFT’s frames. Provides space to build our frame and technical assistance.
+  - name: 日本端子株式会社様
+    name_en: Nippon Tanshi Co., Ltd.
+    logo: /media/past-logos/sp_nihon-tanshi.png
+    url: http://www.nt-web.jp/
+    text: 神奈川県中郡大磯町に本社を置く、端子・コネクタを主力製品として設計、製造、販売している会社です。 今年度は、活動資金のご支援、および、回路基板やチームオリジナルバナーを製作して頂きました。
+    text_en: Based in Oiso, Kanagawa, it designs, manufactures and sells terminals and connectors. This year it provided funding and made circuit boards and an original team banner for us.
+  - name: 株式会社モディー様
+    name_en: MODI Co., Ltd.
+    logo: /media/past-logos/sp_modi.jpg
+    url: http://www.modi.co.jp/index.html
+    text: 自動車の企画から試作製作までを一貫して手掛けている総合デザイン開発会社です。 理想の空力性能を実現するための複雑な形状のカウルでも、 MODI様の充実した設備で製作することが可能です。 大会参加初年度の車両から、カウルの製作をご支援いただいております。
+    text_en: A design and development company covering everything from vehicle planning to prototype building. Its excellent facilities can produce the complex bodywork shapes that ideal aerodynamics call for. It has supported our bodywork since our first competition car.
+  - name: ヒロセ電機様
+    name_en: Hirose Electric Co., Ltd.
+    logo: /media/past-logos/hrs.jpg
+    url: https://www.hirose.com/jp/
+    text: 高性能コネクタを製造販売している会社です。 高電圧コネクタと活動資金をご支援いただきました。
+    text_en: Manufactures and sells high-performance connectors. Provided high-voltage connectors and funding.
+  - name: 岩手生活協同組合
+    name_en: Iwate Co-op
+    logo: /media/past-logos/seikyou.png
+    url: https://www.iwate.coop/
+    text: 店舗、宅配を中心とした食料品、生活雑貨等の購買事業や、葬祭、保証、介護福祉、エネルギー事業を展開している会社です。 食品や活動資金をご支援いただきました。
+    text_en: Runs stores and home delivery for food and household goods, along with funeral, insurance, care and energy services. Provided food and funding.
+  - name: 盛岡いすゞモーター株式会社
+    name_en: Morioka Isuzu Motor Co., Ltd.
+    logo: /media/past-logos/isuzu.png
+    url: http://www.morioka-isuzu.co.jp/
+    text: 自動車（トラック）の販売整備、自動車部品の販売を行っている会社です。 車両運搬用のトラックをお貸ししていただきました。
+    text_en: Sells and services trucks and sells vehicle parts. Lent us a truck to transport our car.
+  - name: 住友電装株式会社様
+    name_en: Sumitomo Wiring Systems, Ltd.
+    logo: /media/past-logos/sumitomodenso.png
+    url: http://www.sws.co.jp/
+    text: 自動車用・機器用ワイヤーハーネスの製造販売、ワイヤーハーネス用・電気機器用部品の製造販売を行っている会社です。 電線、コネクタの物品を提供して頂きました。
+    text_en: Manufactures and sells wiring harnesses for vehicles and equipment, and parts for harnesses and electrical devices. Provided wires and connectors.
+  - name: 日立Astemo株式会社
+    name_en: Hitachi Astemo, Ltd.
+    url: https://www.hitachiastemo.com/jp/
+    text: 自動車部品の製造外車です。 ブレーキ関係の物品をご支援していただきました。
+    text_en: Manufactures automotive parts. Provided brake components.
+  - name: 市光工業株式会社様
+    name_en: Ichikoh Industries, Ltd.
+    logo: /media/past-logos/ichikoh.png
+    url: http://www.ichikoh.com/
+    text: 自動車用ランプ・ミラーの開発製造会社です。 高電圧動作ランプ(TSAL)およびブレーキライト用Mono LEDをご提供頂きました。
+    text_en: Develops and manufactures automotive lamps and mirrors. Provided the high-voltage indicator lamp (TSAL) and Mono LEDs for our brake light.

@@ -1,0 +1,15 @@
+year: 2017
+position: 5
+teams: 13
+headline: ベスト電気回路設計賞を受賞
+headline_en: Winners of the Best Electrical Circuit Design Award
+summary: 総合63位／94チーム、ベスト電気回路設計賞
+summary_en: 63rd of 94 overall, Best Electrical Circuit Design Award
+scores:
+  - label: EVクラス総合
+    value: 5位／13チーム
+  - label: 総合
+    value: 63位／94チーム
+awards:
+  - name: ベスト電気回路設計賞（EVシステム設計が優れているチーム）
+    name_en: Best Electrical Circuit Design Award (for outstanding EV system design)

@@ -1,0 +1,71 @@
+code: IF-23
+year: 2023
+concept: いつでも、どこでも
+concept_en: Anytime, anywhere
+image: /media/machines/if23.jpg
+cad: true
+weight: 350kg
+power: 27kW
+wheelbase: 1850mm
+battery: 6.825kWh
+description: 2023年度製作車両“IF-23”は、マシンコンセプトを「いつでも、どこでも」とし、車両の制作に取り組みました。トルクベクタリングデファレンシャル(TVD)システムを搭載し、車両の旋回性能の向上を目指しました。また今年度は新たに、流体解析に力を入れ、ウイング・ボディカウルを設計しました。
+description_en: IF-23, our 2023 car, was built around the concept “Anytime, anywhere”. It carries a torque vectoring differential (TVD) system to improve cornering. We also put new effort into fluid analysis and used it to design the wings and bodywork.
+leader: 小野寺 優真
+specs:
+  - label: 型式
+    value: IF-23
+  - label: 全長×全幅×全高
+    value: 3165×1547×1236[mm]
+  - label: ホイールベース
+    value: 1850[mm]
+  - label: トレッド
+    value: |-
+      フロント : 1350[mm]
+      リア : 1350[mm]
+  - label: 車両総重量
+    value: 350.0[kg]
+  - label: 前後重量配分
+    value: 30:70
+  - label: サスペンション方式
+    value: |-
+      フロント : ダブルウィッシュボーン
+      リア : ダブルウィッシュボーン
+  - label: ダンパー
+    value: RS-R ダンパー
+  - label: ショックスプリング
+    value: RS-R
+  - label: ブレーキ
+    value: 日立Astemo 2ポットキャリパー
+  - label: ホイールサイズ
+    value: |-
+      フロント:13inch
+      リア:13inch
+  - label: ドライタイヤ
+    value: |-
+      フロント : Hoosier 20.5×6.0-13
+      リア : Hoosier 20.5×7.0-13
+  - label: レインタイヤ
+    value: |-
+      フロント : Hoosier 21×6.5-13
+      リア : Hoosier 21×6.5-13
+  - label: 駆動方式
+    value: RWD(後輪駆動)
+  - label: 駆動装置
+    value: Twin Motor Unit - TMU
+  - label: モータ
+    value: |-
+      モータ方式 : ブラシレスDCモータ×2
+      最大出力 : 27[kW]
+      最大トルク : 73[Nm]
+  - label: バッテリー
+    value: |-
+      搭載バッテリー : EPA270180SP
+      電池容量 : 6.825[kWh]
+feature_title: 特徴
+feature_title_en: Key features
+feature_text: 流体解析に力を入れ設計したウイング・ボディカウル
+feature_text_en: Wings and bodywork designed with fluid analysis
+photos:
+  - image: /media/machines/2023ryuutaiframe.png
+    caption: 流体解析の結果
+    caption_en: Fluid analysis result

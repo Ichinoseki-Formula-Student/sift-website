@@ -1,0 +1,11 @@
+name: いわて生活協同組合
+name_en: Iwate Co-op
+order: 360
+years:
+  - "2025"
+logo: /media/logos/seikyou.png
+url: https://www.iwate.coop/
+support:
+  - year: 2022・2023年度
+    text: 食品と活動資金をご支援いただきました。
+    text_en: Provided food and funding.

@@ -1,0 +1,36 @@
+year: 2018
+position: 5
+teams: 15
+headline: 全審査を完遂し、3つの賞を受賞
+headline_en: Every event completed, three awards won
+summary: 総合35位／93チーム、3つの賞を受賞
+summary_en: 35th of 93 overall, three awards
+image: /media/results/team18.jpg
+scores:
+  - label: EVクラス総合
+    value: 5位／15チーム
+  - label: 総合
+    value: 35位／93チーム
+  - label: デザイン
+    value: 51位
+  - label: コスト
+    value: 40位
+  - label: プレゼンテーション
+    value: 13位
+  - label: アクセラレーション
+    value: 37位
+  - label: スキッドパッド
+    value: 52位
+  - label: オートクロス
+    value: 47位
+  - label: エンデュランス
+    value: 37位
+  - label: 効率
+    value: 5位
+awards:
+  - name: ベスト電気回路設計賞（2年連続）
+    name_en: Best Electrical Circuit Design Award (second year running)
+  - name: ジャンプアップ賞3位
+    name_en: Jump-Up Award, 3rd place
+  - name: 日本自動車工業会会長賞
+    name_en: JAMA Chairman’s Award

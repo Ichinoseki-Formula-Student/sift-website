@@ -1,0 +1,21 @@
+name: 本田技研工業株式会社
+name_en: Honda Motor Co., Ltd.
+order: 10
+years:
+  - "2026"
+  - "2025"
+logo: /media/logos/honda.png
+url: https://www.honda.co.jp/
+photo: /media/sponsors/if25.jpg
+photo_caption: Honda製ツインモーターユニットを載せたIF-25
+photo_caption_en: IF-25, powered by the Honda Twin Motor Unit
+support:
+  - year: 2025年度
+    text: IF-25は、Honda製のツインモーターユニット（TMU）で後輪を駆動します。最大出力は27kW × 2です。
+    text_en: IF-25 is driven at the rear wheels by a Honda Twin Motor Unit (TMU) with a maximum output of 27 kW × 2.
+  - year: 2022・2023年度
+    text: 電気自動車の心臓となるモーターをご支援いただきました。
+    text_en: Provided the motor, the heart of an electric car.
+  - year: 2019年度
+    text: この年からモーターのご支援が始まりました。本田技研工業様で開かれた活動報告会では、成績や反省を発表し、社員の皆様から助言をいただきました。
+    text_en: Honda began supplying our motor this year. We also presented our results at an activity report meeting held at Honda and received advice from its staff.

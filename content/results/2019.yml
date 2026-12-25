@@ -1,0 +1,21 @@
+year: 2019
+position: 12
+teams: 22
+headline: パワートレインを一新した年
+headline_en: The year of the new powertrain
+summary: 総合79位／90チーム
+summary_en: 79th of 90 overall
+image: /media/results/team19.jpg
+text: 車両コンセプト「魁」のもとEVクラス優勝を目指しましたが、パワートレインの一新によりノウハウが通用しない部分も多く、大会までにシェイクダウンさせることができませんでした。
+text_en: Under the concept “Sakigake” we aimed to win the EV class, but with an all-new powertrain much of our know-how no longer applied, and we could not complete a shakedown before the competition.
+scores:
+  - label: EVクラス総合
+    value: 12位／22チーム
+  - label: 総合
+    value: 79位／90チーム
+  - label: デザイン
+    value: 70位
+  - label: コスト
+    value: 57位
+  - label: プレゼンテーション
+    value: 55位

@@ -1,0 +1,15 @@
+name: 株式会社ウエーブロック・アドバンスト・テクノロジー
+name_en: Wavelock Advanced Technology Co., Ltd.
+order: 70
+years:
+  - "2026"
+  - "2025"
+logo: /media/logos/wavelock.png
+url: https://www.wavelock-at.co.jp/
+photo: /media/sponsors/hv.jpg
+photo_caption: IF-25のバッテリーコンテナ
+photo_caption_en: The battery container of IF-25
+support:
+  - year: 2025年度
+    text: マシンに搭載するバッテリーを5モジュールご支援いただきました。
+    text_en: Provided five battery modules for the car.

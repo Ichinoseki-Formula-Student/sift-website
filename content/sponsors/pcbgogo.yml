@@ -1,0 +1,15 @@
+name: PCBGOGO.JP
+name_en: PCBGOGO.JP
+order: 310
+years:
+  - "2026"
+  - "2025"
+logo: /media/logos/pcbgogo.png
+url: https://www.pcbgogo.jp/promo/sift
+photo: /media/sponsors/pcbgogo.jpg
+photo_caption: 製造していただいた回路基板
+photo_caption_en: The finished circuit boards
+support:
+  - year: 2025年度
+    text: 基板の製造をご支援いただきました。仕上がりも良く、とても満足しています。
+    text_en: Manufactured our circuit boards. They came out beautifully, and we are very happy with them.

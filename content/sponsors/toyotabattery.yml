@@ -1,0 +1,11 @@
+name: トヨタバッテリー株式会社
+name_en: Toyota Battery Co., Ltd.
+order: 100
+years:
+  - "2025"
+logo: /media/logos/toyotabattery.png
+url: https://www.toyota-battery.com/
+support:
+  - year: 2018・2019年度
+    text: プライムアースEVエナジー株式会社の社名だった当時に、活動資金をご支援いただきました。
+    text_en: Provided funding under its former name, Primearth EV Energy Co., Ltd.

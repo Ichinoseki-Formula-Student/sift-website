@@ -1,0 +1,23 @@
+year: 2015
+position: 6
+teams: 9
+headline: 初めての大会
+headline_en: Our first competition
+summary: 初参戦、総合79位／86チーム
+summary_en: First entry, 79th of 86 overall
+image: /media/results/team15.jpg
+text: 電気車検という大きな壁に阻まれ、動的審査への参加は叶いませんでした。しかし初参加で機械車検とチルト・重量試験を通過し、大会の雰囲気や流れを体験できたことは大きな収穫でした。
+text_en: Electrical inspection proved too high a wall, and we could not enter the dynamic events. Even so, passing mechanical inspection and the tilt and weight tests at our first attempt, and experiencing the competition itself, was a great gain.
+scores:
+  - label: EVクラス総合
+    value: 6位／9チーム
+  - label: 総合
+    value: 79位／86チーム
+  - label: プレゼンテーション
+    value: 54位／84チーム
+  - label: デザイン
+    value: 78位／82チーム
+  - label: 機械車検、チルト・重量
+    value: 通過
+  - label: 電気車検
+    value: 不通過

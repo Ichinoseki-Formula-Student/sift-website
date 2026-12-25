@@ -1,0 +1,21 @@
+name: 協和工業株式会社
+name_en: Kyowa Industrial Co., Ltd.
+order: 230
+years:
+  - "2026"
+  - "2025"
+logo: /media/logos/kyowa.png
+url: https://www.kyowa-uj.com/
+photo: /media/sponsors/kyowa.jpg
+photo_caption: ユニバーサルジョイント
+photo_caption_en: Universal joints
+support:
+  - year: 2025年度
+    text: ユニバーサルジョイントをご支援いただきました。
+    text_en: Provided universal joints.
+  - year: 2017〜2019年度
+    text: 等速ジョイントをご提供いただきました。
+    text_en: Provided constant-velocity joints.
+  - year: 2015年度
+    text: ユニバーサルジョイントをご提供いただきました。
+    text_en: Provided universal joints.

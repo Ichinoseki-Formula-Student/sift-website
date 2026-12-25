@@ -1,0 +1,74 @@
+code: IF-19
+year: 2019
+concept: 魁
+concept_en: Sakigake (Pioneer)
+image: /media/machines/if19.jpg
+weight: 430kg
+power: 27kW
+wheelbase: 1760mm
+battery: 8.4kWh
+description: 2019年度製作車両“IF-19”は、車両コンセプト「魁」のもと、回生ブレーキを用いたベクタリング制御により異次元のコーナリングを実現する車両の製作を目指しました。また、出力を大幅に向上させるべくEVパワートレインを一新し、出力が昨年比10kW向上しました。
+description_en: IF-19, our 2019 car, was built under the concept “Sakigake” (pioneer). It aimed for an entirely new level of cornering through torque vectoring control using regenerative braking. We also renewed the EV powertrain to raise output substantially, gaining 10 kW over the previous year.
+leader: 千葉 魁志
+specs:
+  - label: 型式
+    value: IF-19
+  - label: 全長×全幅×全高
+    value: 2900ｘ1500ｘ1173[mm]
+  - label: ホイールベース
+    value: 1760[mm]
+  - label: トレッド
+    value: |-
+      フロント 1300[mm]
+      リア 1320[mm]
+  - label: 車両総重量
+    value: 430.0[kg]
+  - label: 前後重量配分
+    value: 30：70
+  - label: サスペンション方式
+    value: |-
+      フロント ダブルウィッシュボーン
+      リア ダブルウィッシュボーン
+  - label: ダンパー
+    value: RS-R ダンパー
+  - label: ショックスプリング
+    value: RS-R
+  - label: ブレーキ
+    value: NISSIN 2ポットキャリパー
+  - label: ホイールサイズ
+    value: |-
+      フロント 13inch
+      リア 13inch
+  - label: ドライタイヤ
+    value: |-
+      フロント Hoosier 20.5ｘ6.0-13
+      リア Hoosier 20.5ｘ7.0-13
+  - label: レインタイヤ
+    value: |-
+      フロント Hoosier 21x6.5-13
+      リア Hoosier 21x6.5-13
+  - label: 駆動方式
+    value: RWD(後輪駆動)
+  - label: 駆動装置
+    value: Twin Motor Unit - TMU
+  - label: モータ
+    value: |-
+      モータ方式 ブラシレスモータｘ2
+      最大出力 27[kW]
+      最大トルク 73[Nm]
+  - label: バッテリー
+    value: |-
+      搭載バッテリー LEV40-8
+      電池容量 8.4[kWh]
+  - label: フレーム
+    value: 25.4mmｘt6.0mm STKM13
+  - label: カウル
+    value: MODI オーダーメイド CFRP, GFRP
+feature_title: 特徴
+feature_title_en: Key features
+feature_text: 小型軽量化したTVD
+feature_text_en: A smaller, lighter TVD
+photos:
+  - image: /media/machines/tvd_2017.jpg
+    caption: TVDのCAD図
+    caption_en: CAD image of the TVD

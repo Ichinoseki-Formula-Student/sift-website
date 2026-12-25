@@ -1,0 +1,21 @@
+year: 2025
+headline: 7年ぶりに、全車検合格
+headline_en: All inspections passed for the first time in 7 years
+summary: 7年ぶりの全車検合格
+summary_en: All inspections passed for the first time in 7 years
+image: /media/results/team25.jpg
+text: IF-25で参戦。車検では多くのトラブルに見舞われましたが、1年生から5年生まで全員で修正を重ね、動的種目の出走終了20分前にすべての車検に合格しました。コースには着いたものの、残り2台というところで時間切れとなり、7年ぶりの出走はなりませんでした。
+text_en: We entered IF-25. Inspection brought many problems, but everyone from first-years to fifth-years worked on the fixes, and we passed every inspection 20 minutes before the dynamic events closed. We made it to the track, but time ran out with two cars still ahead of us, and our first run in seven years was not to be.
+scores:
+  - label: 機械車検・電気車検
+    value: 合格
+  - label: チルト試験・ブレーキ試験
+    value: 合格
+  - label: プレゼンテーション
+    value: 19位／EV 25チーム中
+  - label: デザイン
+    value: 22位／EV 25チーム中
+  - label: コスト
+    value: 23位／EV 25チーム中
+  - label: 動的種目
+    value: 時間切れのため出走ならず

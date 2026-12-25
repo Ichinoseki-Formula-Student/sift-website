@@ -1,0 +1,53 @@
+code: IF-25
+year: 2025
+concept: No Trouble
+concept_en: No Trouble
+image: /media/machines/if25.jpg
+weight: 359.5kg
+power: 27kW × 2
+wheelbase: 2100mm
+battery: 30Ah / 269.8V
+description: |-
+  「大会で確実に走行したい」という思いから、マシンコンセプトを「No Trouble」としました。強度の高い素材を使用し、ルールへの適合を容易にするため、シンプルな設計としています。
+
+  Honda製のツインモーターユニットと、大容量化した株式会社IDF製の新しいバッテリーを採用。約2年をかけて製作し、2025年度大会で全車検に合格しました。
+description_en: |-
+  We wanted a car that would definitely run at the competition, so we chose “No Trouble” as the concept. It uses high-strength materials and a simple design that makes it easier to meet the rules.
+
+  It uses a Honda twin motor unit and a new, higher-capacity battery made by IDF. Built over about two years, it passed every inspection at the 2025 competition.
+specs:
+  - label: 型式
+    value: IF-25
+  - label: フレーム構造
+    value: スペースフレーム
+  - label: ホイールベース
+    value: 2100mm
+  - label: トレッド
+    value: 1350mm
+  - label: 重量
+    value: フロント 130.5kg／合計 359.5kg
+  - label: 駆動装置
+    value: Twin Motor Unit - TMU
+  - label: 駆動方式
+    value: RWD（後輪駆動）
+  - label: モーター方式
+    value: 永久磁石式同期電動機
+  - label: 最大出力
+    value: 27kW × 2
+  - label: バッテリー容量
+    value: 30Ah
+  - label: バッテリー最大電圧
+    value: 269.8V
+feature_title: 製作の記録
+feature_title_en: Build diary
+crop_photos: true
+photos:
+  - image: /media/machines/hv.jpg
+    caption: 自作基板を搭載したバッテリーコンテナ
+    caption_en: Battery container with our own circuit boards
+  - image: /media/machines/night.jpg
+    caption: 夜の車庫で進めた製作作業
+    caption_en: Building into the night
+  - image: /media/machines/rain.jpg
+    caption: レインテスト後のIF-25のノーズ
+    caption_en: IF-25’s nose after the rain test

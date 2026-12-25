@@ -1,0 +1,12 @@
+year: 2021
+position: 6
+teams: 12
+headline: EVクラス6位
+headline_en: 6th in the EV class
+summary: 総合41位／60チーム
+summary_en: 41st of 60 overall
+scores:
+  - label: EVクラス総合
+    value: 6位／12チーム
+  - label: 総合
+    value: 41位／60チーム
