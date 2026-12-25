@@ -98,7 +98,7 @@ page('result.html','大会結果','学生フォーミュラ日本大会におけ
 
 // ---------- ニュース ----------
 const logs=JSON.parse(fs.readFileSync(path.join(__dirname,'logs.json'),'utf8'));
-const card=n=>`<article class="rv">${n.img?`<img loading="lazy" src="${n.img}" alt="">`:'<div class="ni"><img src="assets/mark.png" alt=""></div>'}<time>${esc(n.d)}</time><h3><a href="${n.url}">${n.t}</a></h3><p>${n.ex}</p></article>`;
+const card=n=>`<article class="rv">${n.img?`<img loading="lazy" src="${n.img}.s.webp" alt="">`:'<div class="ni"><img src="assets/mark.png" alt=""></div>'}<time>${esc(n.d)}</time><h3><a href="${n.url}">${n.t}</a></h3><p>${n.ex}</p></article>`;
 for(const n of news)page(n.url,n.t,n.ex,`<section class="ph nh${n.img?'':' plain'}">${n.img?`<img class="side" src="${n.img}" alt="">`:''}<div class="wrap"><time>${esc(n.d)}</time><h1>${n.t}</h1></div></section>
 <section class="nbody"><div class="wrap"><div class="md">${n.body}</div><div class="btns"><a class="btn w" href="news.html">ニュース一覧へ</a></div></div></section>`,'news.html');
 page('news.html','ニュース','SIFTの活動報告。大会、試走会、展示、報告会などの記録です。',ph('ニュース','大会、試走、展示、報告会。日々の活動の記録です。','assets/sky.jpg','大会会場でのチーム集合写真')+`<section class="sec"><div class="wrap"><div class="news" style="margin-top:0">${news.map(card).join('')}</div>${logs.length?`<h2 style="margin-top:100px;font-size:28px">これまでのお知らせ</h2><ul class="logs">${logs.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:''}</div></section>`);

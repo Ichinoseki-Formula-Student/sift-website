@@ -28,5 +28,7 @@ exports.load=root=>{const warn=[],C=path.join(root,'content'),P=path.join(root,'
 exports.copyPublic=async(from,to)=>{let n=0;const walk=async(d)=>{for(const e of fs.readdirSync(path.join(from,d),{withFileTypes:true})){const p=path.join(d,e.name);if(e.isDirectory()){await walk(p);continue}
  fs.mkdirSync(path.join(to,d),{recursive:true});const a=path.join(from,p),b=path.join(to,p),x=path.extname(p).toLowerCase();
  if(!/^\.(jpe?g|png|webp)$/.test(x)){fs.copyFileSync(a,b);continue}n++;
+ // ニュース一覧用の小さい画像
+ if(d.split(path.sep).join('/').startsWith('media/news'))await sharp(a).rotate().resize({width:900,withoutEnlargement:true}).webp({quality:80}).toFile(b+'.s.webp').catch(()=>{});
  try{const m=await sharp(a).metadata();if(!m.exif&&!m.xmp&&m.width<=2200&&m.height<=2200){fs.copyFileSync(a,b);continue}
   const s=sharp(a).rotate().resize({width:2200,height:2200,fit:'inside',withoutEnlargement:true});await (x==='.png'?s.png():x==='.webp'?s.webp({quality:82}):s.jpeg({quality:82})).toFile(b)}catch(e){console.log(`::warning::画像 ${p} を処理できません: ${e.message}`)}}};await walk('');return n};
