@@ -42,7 +42,7 @@ GitHub の Actions を開き、「サイトを公開」が赤ければ押しま�
 - `build/` 生成プログラム。`npm ci && npm run build` で `dist/` に書き出します
 - `build/en.json` 固定の文章の英訳
 - `.pages.yml` 編集画面の設定
-- `.github/workflows/publish.yml` 自動公開の設定。試作中は `NOINDEX: '1'` で検索結果に出ないようにしています
+- `.github/workflows/publish.yml` 自動公開の設定。仮のURL(github.io)の間は検索結果に出ず、独自ドメインを設定すると自動で出るようになります
 - 英語版が `/`、日本語版が `/ja/` です
 
 各社のロゴと写真の権利は、それぞれの権利者にあります。
